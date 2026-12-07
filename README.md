@@ -15,7 +15,7 @@ links:
 - 🌱 Currently learning: German 🇩🇪 and Polish 🇵🇱
 
 
-- 📫 How to reach me:
+
 📫 **Personal & Professional:** [yazannalsalloumi@gmail.com](mailto:yazannalsalloumi@gmail.com)
 
 🤝 **Five Foundry – Partnerships & Collaborations:** [yazanalsaloumi.fou@gmail.com](mailto:yazanalsaloumi.fou@gmail.com)
